@@ -66,15 +66,15 @@ wheels = [
 
 [[package]]
 name = "cad"
-version = "0.11.20"
+version = "0.11.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "pillow" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7f/b7/7a15c9496c63d210a792e7ffaf702b189287860ea6a171ae4ba497081f05/cad-0.11.20.tar.gz", hash = "sha256:21470989841ccb3022dae81bd1df8ca07fb49c476efed74b36eb44d401194227", size = 5454710, upload-time = "2026-11-28T18:09:47.226Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/63/95aae7044020d3f95a8b7853da43f68e34649ab1a13ecc96d99137e2be69/cad-0.11.21.tar.gz", hash = "sha256:fca95800273ad0f54c216a540086648376b863e68eec9ebf559871514a0ab953", size = 5455190, upload-time = "2026-11-29T17:31:48.559Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c2/b7/15e7257ec52d6e46d348df3a30535f344a267830ff5de8acd16d2f75c39e/cad-0.11.20-py3-none-any.whl", hash = "sha256:561340b72ede5495216f3aa6ec1c9fbe21625afc3058f24b94df8c6a493aa08a", size = 5645923, upload-time = "2026-11-28T18:09:45.295Z" },
+    { url = "https://files.pythonhosted.org/packages/67/14/f49c7acf78ab09fb5d1dfe8889d996f3dbb3e15ddbb9e5ea30c096440abe/cad-0.11.21-py3-none-any.whl", hash = "sha256:b7b24835b21522b4042942687606908ec1812ab40aac55910b90fd44f6ca18db", size = 5646276, upload-time = "2026-11-29T17:31:46.191Z" },
 ]
 
 [package.optional-dependencies]
@@ -92,26 +92,26 @@ build123d = [
 
 [[package]]
 name = "cad-mcp"
-version = "0.11.20"
+version = "0.11.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cad" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/99/10/fc8ad9f5ecee71ddaf20bf5c22f246a65981d5460602005e0922a9ef5983/cad_mcp-0.11.20.tar.gz", hash = "sha256:0d35e0a6238c56768b5ad8c33b9c7fc2ae33f2254108c967a78d4589fa7ff5d2", size = 1516, upload-time = "2026-11-28T18:10:18.149Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/1c/3b7b519aa6328db6c5f0839a68d3539a426ef93169ad43c6505e062ebbc2/cad_mcp-0.11.21.tar.gz", hash = "sha256:0b70f942a6f77951ae85396b0c29ec8cf931ee37b2faa99f1f14bb53853009f3", size = 1524, upload-time = "2026-11-29T17:32:08.416Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/85/06/bd75772ddfa6dab1766da1c98f810585aca211005a5da94acb2660e75288/cad_mcp-0.11.20-py3-none-any.whl", hash = "sha256:8cfdd4c9255445293098412b5937e7663eb0b9405907516f2932f5c839eb2df3", size = 1567, upload-time = "2026-11-28T18:10:15.792Z" },
+    { url = "https://files.pythonhosted.org/packages/4a/4d/3d78cd61182bcdbb18016acd99647d92319e16e81a4020b70edd9c98f250/cad_mcp-0.11.21-py3-none-any.whl", hash = "sha256:0bf2e9e10d239f53e80b96e902454755725ce74affdf9429689ebdc06c4d3b0e", size = 1567, upload-time = "2026-11-29T17:32:06.145Z" },
 ]
 
 [[package]]
 name = "cad-server"
-version = "0.11.20"
+version = "0.11.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cad" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/49/b7/521041da81692fa33532428e124227b8fcce3c51dd326f0f4e5ae606f86f/cad_server-0.11.20.tar.gz", hash = "sha256:272de8959a6c9f685ece6b27314bcae82384b087c879d744855f2b481517de57", size = 1641, upload-time = "2026-11-28T18:10:19.141Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6e/49/6e57fce628165a6c08063f403a7d2106039191ea1dfd08735d06fbf63c1d/cad_server-0.11.21.tar.gz", hash = "sha256:eb520b6f28e64269aa55eeb322e105d0a245a767a1e1fa9c0fb9ae99f9863033", size = 1639, upload-time = "2026-11-29T17:32:09.294Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3b/07/a89f389543733ec31d5df55320d60d9fc4930889da857206c8af5619275b/cad_server-0.11.20-py3-none-any.whl", hash = "sha256:158f0da87daff2fa3c76c3aff5c277d7583d5bdb050a1af232d2e5260f5a166b", size = 1602, upload-time = "2026-11-28T18:10:16.805Z" },
+    { url = "https://files.pythonhosted.org/packages/80/a2/9d99706245daa1b806ad0127e4e3d31cb617e8b346dc0d8ef70ce019d4ee/cad_server-0.11.21-py3-none-any.whl", hash = "sha256:5db4b3b6b2e597c7682bdd4090696c4b91410e46dcc335bafa68edd7af3f8b85", size = 1602, upload-time = "2026-11-29T17:32:07.056Z" },
 ]
 
 [[package]]
@@ -555,9 +555,9 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "build123d", specifier = "==0.13.0" },
-    { name = "cad", extras = ["build123d"], specifier = "==0.11.20" },
-    { name = "cad-mcp", specifier = "==0.11.20" },
-    { name = "cad-server", specifier = "==0.11.20" },
+    { name = "cad", extras = ["build123d"], specifier = "==0.11.21" },
+    { name = "cad-mcp", specifier = "==0.11.21" },
+    { name = "cad-server", specifier = "==0.11.21" },
     { name = "markdown-it-py", specifier = "==4.3.0" },
     { name = "yacv-server", specifier = "==0.12.2" },
 ]
