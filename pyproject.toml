@@ -4,16 +4,16 @@ version = "0.1.0"
 description = "Personal CAD and 3D printing models"
 requires-python = "==3.14.*"
 dependencies = [
-    "build123d==0.13.0",
-    "cad-mcp==0.11.22",
-    "cad-server==0.11.22",
-    "cad[build123d]==0.11.22",
+    "build123d==0.14.0",
+    "cad-mcp==0.11.25",
+    "cad-server==0.11.25",
+    "cad[build123d]==0.11.25",
     "markdown-it-py==4.3.0",
-    "yacv-server==0.12.2",
+    "yacv-server==0.13.0",
 ]
 
 [build-system]
-requires = ["uv_build==0.13.12"]
+requires = ["uv_build==0.13.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
