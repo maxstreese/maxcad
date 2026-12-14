@@ -7,11 +7,18 @@
 // .github/renovate-global.jsonc; this file is the per-repository part.
 //
 // What pins what: pyproject.toml pins every Python package exactly (uv.lock
-// the rest); flake.lock pins the toolchain the dev shell brings, the Python
-// interpreter (nixpkgs' python314) among it. pyproject.toml asks only for
-// Python 3.14.x, so the exact version lives in one place: a second exact pin
-// would break the lock on every nixpkgs bump with a Python patch release, as
-// .python-version beside requires-python once did (PR #1, 2026-11-08).
+// the rest), build123d excepted. It is listed there without a version: `cad`
+// allows only a range of it (`cad[build123d]`), so an exact pin of the latest
+// release cannot be locked until cad allows that release, and it failed the
+// whole grouped PR (2026-12-12, build123d 0.14.0 against cad 0.11.25).
+// Unversioned, Renovate skips it and uv.lock holds the newest release cad
+// allows, moved by the lock refresh below.
+//
+// flake.lock pins the toolchain the dev shell brings, the Python interpreter
+// (nixpkgs' python314) among it. pyproject.toml asks only for Python 3.14.x,
+// so the exact version lives in one place: a second exact pin would break the
+// lock on every nixpkgs bump with a Python patch release, as .python-version
+// beside requires-python once did (PR #1, 2026-11-08).
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
 
@@ -72,9 +79,9 @@
 
   // text-to-cad's library (`cad`), server (`cad-server`) and MCP server
   // (`cad-mcp`) are all in pyproject.toml, released together. cad-server
-  // requires cad at its own release, so uv cannot lock those two apart;
-  // cad-mcp declares nothing, and scripts/sync_skills.py (in CI) fails while
-  // any of the three differs. The group below puts them in the same PR.
+  // and cad-mcp each require cad at their own release, so uv cannot lock the
+  // three apart, and scripts/sync_skills.py (in CI) fails while any of them
+  // differs. The group below puts them in the same PR.
 
   "packageRules": [
     {
