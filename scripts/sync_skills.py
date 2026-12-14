@@ -38,8 +38,9 @@ SOURCE = "earthtojake/text-to-cad"
 # The skills this repo uses. The release also has engineering-drawing, pcb,
 # robot-simulation and sendcutsend.
 SKILLS = ["cad", "print3d"]
-# Released together and speaking one contract; cad-server requires cad at its
-# own release, cad-mcp declares nothing, so this is where a split shows.
+# Released together and speaking one contract; cad-server and cad-mcp each
+# require cad at their own release, so uv should not lock them apart. This is
+# the check that says so if it ever does.
 PACKAGES = ["cad", "cad-server", "cad-mcp"]
 
 
