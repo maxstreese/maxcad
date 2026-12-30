@@ -559,7 +559,7 @@ requires-dist = [
     { name = "cad-mcp", specifier = "==0.11.31" },
     { name = "cad-server", specifier = "==0.11.31" },
     { name = "markdown-it-py", specifier = "==4.4.0" },
-    { name = "yacv-server", specifier = "==0.13.0" },
+    { name = "yacv-server", specifier = "==0.13.1" },
 ]
 
 [[package]]
@@ -1141,14 +1141,14 @@ wheels = [
 
 [[package]]
 name = "yacv-server"
-version = "0.13.0"
+version = "0.13.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "build123d" },
     { name = "pillow" },
     { name = "pygltflib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1f/1c/939e0b036cf6d2607203694ee752b91762800d73e364bf77d11f15a5a55f/yacv_server-0.13.0.tar.gz", hash = "sha256:838ded6b4cd73c36868742ad478f22fdc2183913d52a87ea84efaec701058f45", size = 691786, upload-time = "2026-12-12T12:27:13.103Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/e6/1366388d8f71dff6c7daa97592fac7f0776d731eb057eee724788b5000ff/yacv_server-0.13.1.tar.gz", hash = "sha256:a7636588c7e1263a60ee4aadcdcc70321464771ec4e91f7f4cfeaccb45192c00", size = 694123, upload-time = "2026-12-29T19:30:31.708Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f7/86/9da11d8e56a203f1aaa5242ce2ec6cf95454629faeed12265ef0ef8bda18/yacv_server-0.13.0-py3-none-any.whl", hash = "sha256:a2cb076bacf87ac17cfcdef257b1e587ee6f1ca7eb4380a84f986e0dba9aba4f", size = 3539871, upload-time = "2026-12-12T12:27:11.821Z" },
+    { url = "https://files.pythonhosted.org/packages/72/9e/440904d8f906d51ca7f663c5ffaefe3296162fd211cf52ee158e05da5d70/yacv_server-0.13.1-py3-none-any.whl", hash = "sha256:165d2ba053dac00828f4bafb69b724c1063eed0a7ebdfd089d62dc4114e2581e", size = 3582822, upload-time = "2026-12-29T19:30:30.379Z" },
 ]
