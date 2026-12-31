@@ -1,8 +1,8 @@
 {
   "source": "earthtojake/text-to-cad",
-  "release": "0.11.31",
+  "release": "0.11.32",
   "skills": {
-    "cad": "6d721bdb0fee3fafb36506e2583e705ee6e3299c4346e3b1ee8577fc4ef9dcee",
-    "print3d": "994ed5e35e60467236413ee45158ea1de034620044621a3ad822e75909e70241"
+    "cad": "49c7695bf835ed570359338b39543d10adc77949ec833b5db686ed528a373b36",
+    "print3d": "2e78de2c3c0e1bf2fbef712f7a563aa94ffbf76b5563141e3ff63302f3dd3c13"
   }
 }
